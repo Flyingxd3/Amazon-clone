@@ -1,0 +1,870 @@
+.navbar{
+    height: 60px;
+    width: 100%;
+    background-color: black;
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    display: flex;
+    align-items: center;
+    color: white;
+    p { font-size: 16px;
+        margin-left: 10px;
+        font-family: "Amazon Ember", "Arial", "sans-serif";
+    }
+}
+
+.navbar img{
+    height: 25px;
+    width: auto;
+    position: relative;
+    top: 5px;
+}
+
+#india{
+    color: white;
+    font-size: 14px;
+    flex-shrink: 2;
+    position: relative;
+    left: -7px;
+}
+
+#deliver{
+    color: gray;
+    font-size: 11px;
+    flex-direction: column;
+    position: relative;
+    top: 11px;
+    left: 8px;
+}
+
+#smallcontainer{
+    display: flexbox;
+    position: relative;
+    height: 70px;
+    width: 60px;
+    flex-direction: column;
+    flex-shrink: 1;
+    left: 30px;
+    top: 0px;
+}
+
+img{
+    position: relative;
+    left: 10px;
+    height: 20px;
+    width: 20px;
+}
+
+.All{
+    border-radius: 10%;
+    border: none;
+    height: 30px;
+    width: 40px;
+    background-color: rgb(58, 58, 58);
+    position: relative;
+    left: 50px;
+    display: flex;
+    padding-left: 5px;
+    padding-top:8px;
+}
+
+.dropdown button{
+    background-color: rgba(255, 255, 255, 0.80);
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    cursor: pointer;
+}
+
+.dropdown a{
+    display: block;
+    color: black;
+    text-decoration: none;
+    padding: 10px 15px;
+}
+
+.dropdown .content{
+    display: none;
+    position: absolute;
+    background-color: rgba(255, 255, 255, 0.95);
+    min-width: 150px;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.616);
+    z-index: 1;
+}
+
+.dropdown:hover .content{
+    display: block;
+    width: 100px;
+}
+.dropdown:hover button{
+    background-color: rgb(73, 73, 73);
+}
+.dropdown a:hover{
+    background-color: rgb(153, 183, 255);
+}
+
+.dropdown{
+    position: relative;
+    left: 50px;
+}
+
+.arrow i{
+    position: relative;
+    left: 35px;
+    font-size: 10px;
+    top: -32px;
+}
+
+.arrow button{
+    text-align: left;
+    justify-content: left;
+}
+
+.arrow button{
+    width: 55px;
+    height: 45px;
+    border: gray;
+}
+
+.arrow{
+    height: 45px;
+    width: 50px;
+}
+
+.search_bar{
+    position: relative;
+    width: 1175px;
+    height: 45px;
+    background-color: rgb(31, 31, 31);
+    border: none;
+    left: 60px;
+    top: 1px;
+}
+
+.search_icon i{
+    position: relative;
+    right: -10px;
+    height: 40px;
+    font-size: 20px;
+    top: 12px;
+    color: rgb(234, 239, 243);
+}
+
+.search_icon{
+    position: relative;
+    width: 45px;
+    height: 45px;
+    background-color: rgb(212, 140, 6);
+    border-radius: 10%;
+    right: -63px;
+}
+
+.US_flag{
+    position: relative;
+    left: 70px;
+    top: -28px;
+}
+
+.EN{
+    position: relative;
+    left: 108px;
+    top: -77px;
+    font-weight: bolder;
+    font-family: Helvetica, sans-serif;
+    font-size: small;
+}
+
+#down{
+    position: relative;
+    left: 128px;
+    font-size: 8px;
+    top: -123px;
+}
+
+.sign_in{
+    position: relative;
+    left: 170px;
+    top: -210px;
+    font-size: 12px;
+    font-family: 'Amazon Ember', sans-serif;
+    white-space: nowrap;
+    font-weight: 500;
+}
+
+@import url(/Amazon\ Ember.ttf);
+
+.details{
+    position: relative;
+    left: 170px;
+    top: -240px;
+    white-space: nowrap;
+    font-family: 'Amazon Ember', sans-serif;
+    font-weight: 800;
+}
+
+#down2{
+    font-size: 8px;
+    position: relative;
+    left: 270px;
+    top: -280px;
+}
+
+.returns{
+    position: relative;
+    left: 310px;
+    top: -365px;
+    font-family: 'Amazon Ember', sans-serif;
+    font-weight: 500;
+    font-size: 12px;
+}
+
+.orders{
+    position: relative;
+    left: 310px;
+    top: -395px;
+    font-family: 'Amazon Ember', sans-serif;
+    font-weight: 800;
+    font-size: 12px;
+    white-space: nowrap;
+}
+
+#cart{
+    position: relative;
+    left: 400px;
+    top: -445px;
+    font-size: 32px;
+}
+
+.cart2{
+    position: relative;
+    left: 440px;
+    top: -500px;
+    font-family: 'Amazon Ember', sans-serif;
+    font-weight: 800;
+    font-size: 15px;
+    white-space: nowrap;
+}
+
+.photo_container{
+    width: 1600px;
+    height: 493px;
+    position: relative;
+    padding: 8px;
+    background-color: rgb(22, 22, 22);
+    right: 1300px;
+    top: -500px;
+    display: flex;
+    overflow-x: auto;
+    border-radius: 10px;
+}
+
+.item_1 img{
+    position: relative;
+    width: 300px;
+    height: auto;
+    left: 0px;
+    border-radius: 15px;
+}
+
+.item_1 h1{
+    text-decoration: none;
+    color: white;
+    position: absolute;
+    top: 0px;
+    left: 15px;
+    font-size: 35px;
+}
+
+.item_1 h3{
+    text-decoration: none;
+    color: white;
+    position: absolute;
+    top: 50px;
+    left: 20px;
+    font-size: 20px;
+}
+
+.item_2 img{
+    position: relative;
+    width: 300px;
+    height: auto;
+    left: 8px;
+    border-radius: 15px;
+}
+
+.item_2 h3{
+    text-decoration: none;
+    color: white;
+    position: absolute;
+    top: 10px;
+    left: 330px;
+    font-size: 20px;
+}
+
+.item_2 h1{
+    text-decoration: none;
+    color: white;
+    position: absolute;
+    top: 35px;
+    left: 320px;
+    font-size: 30px;
+}
+
+.item_2 .text_2{
+    text-decoration: none;
+    color: white;
+    position: absolute;
+    top: 62px;
+    left: 330px;
+    font-size: 40px;
+}
+
+.item_3 img{
+    position: relative;
+    width: 300px;
+    height: auto;
+    left: 15px;
+    border-radius: 15px;
+}
+
+.item_4 img{
+    position: relative;
+    width: 300px;
+    height: auto;
+    left: 22px;
+    border-radius: 15px;
+}
+
+.item_5 video{
+    position: relative;
+    width: 300px;
+    height: auto;
+    left: 22px;
+    border-radius: 15px;
+    top: 5px;
+}
+
+.item_6 img{
+    position: relative;
+    width: 300px;
+    height: auto;
+    left: 30px;
+    border-radius: 15px;
+}
+
+.item_7 img{
+    position: relative;
+    width: 300px;
+    height: auto;
+    left: 38px;
+    border-radius: 15px;
+}
+
+.item_8 video{
+    position: relative;
+    width: 300px;
+    height: auto;
+    left: 46px;
+    border-radius: 15px;
+    top: 5px;
+}   
+
+.item_5 h1{
+    text-decoration: none;
+    color: white;
+    position: absolute;
+    top: -5px;
+    left: 940px;
+    font-size: 40px;
+}
+
+.item_3 h2{
+    text-decoration: none;
+    color: white;
+    position: absolute;
+    top: 4px;
+    left: 645px;
+    font-size: 40px;
+}
+
+.item_3 h1{
+    text-decoration: none;
+    color: white;
+    position: absolute;
+    top: 40px;
+    left: 790px;
+    font-size: 40px;
+}
+
+.small_photo_container {
+    position: relative;
+    height: 570px;
+    width: 400px;
+    top: -480px;
+    left: -1290px;
+    border-radius: 10px;
+    border: 0.3px gray solid;
+}
+
+@font-face {
+    font-family: Amazon;
+    src: url(AmazonEmberDisplay_Bd.ttf);
+}
+
+.small_photo_container h1 {
+    position: relative;
+    left: 10px;
+    font-size: 23px;
+    font-family: Amazon;
+    font-weight: bolder;
+    top: -5px;
+}
+
+.item_11 img {
+    position: relative;
+    width: 190px;
+    height: auto;
+    left: 25px;
+    border-radius: 15px;
+    top: -25px;
+    padding: 10px 0px;
+    aspect-ratio: 1/1;
+    object-fit: cover;
+}
+
+.item_12 img {
+    position: relative;
+    height: 180px;
+    width: auto;
+    left: -12px;
+}
+
+#arrow_1 {
+    position: relative;
+    top: -205px;
+    right: -370px;
+    opacity: 0.2;
+    font-weight: 100px;
+}
+
+@font-face {
+    font-family: light_2;
+    src: url(segoeuithis.ttf);
+}
+
+.item_13 img {
+    position: relative;
+    height: 180px;
+    width: auto;
+    left: -8px;
+}
+
+.small_photo_container h6 {
+    font-family: "Segoe UI Variable", "Segoe UI", system-ui, -apple-system, sans-serif;
+    font-weight: 400;
+    font-size: 14px;
+    opacity: 0.9;
+}
+
+.small_photo_container .h6_1 {
+    position: relative;
+    top: -45px;
+    left: 16px;
+}
+
+.small_photo_container .h6_2 {
+    position: relative;
+    top: -98px;
+    left: 205px;
+}
+
+.item_14 img {
+    position: relative;
+    height: 180px;
+    width: auto;
+    left: 15px;
+    top: -200px;
+}
+
+.item_15 img {
+    position: relative;
+    height: 180px;
+    width: auto;
+    left: 20px;
+    top: -200px;
+}
+
+.small_photo_container .h6_3 {
+    position: relative;
+    top: 87px;
+    left: 15px;
+}
+
+.small_photo_container .h6_4 {
+    position: relative;
+    top: 37px;
+    left: 204px;
+}
+
+.small_photo_container_2 {
+    position: relative;
+    height: 570px;
+    width: 400px;
+    top: -1052px;
+    left: -880px;
+    border-radius: 10px;
+    border: 0.3px gray solid;
+}
+.small_photo_container_2 h1 {
+    position: relative;
+    left: 10px;
+    font-size: 23px;
+    font-family: Amazon;
+    font-weight: bolder;
+    top: -5px;
+}
+
+#arrow_2 {
+    position: relative;
+    top: -45px;
+    right: -365px;
+    opacity: 0.2;
+    font-weight: 100px;
+}
+
+.item_16 img{
+    position: relative;
+    height: 180px;
+    width: auto;
+    left: 15px;
+    top: -120px;
+}
+
+.small_photo_container_2 h6 {
+    font-family: "Segoe UI Variable", "Segoe UI", system-ui, -apple-system, sans-serif;
+    font-weight: 400;
+    font-size: 14px;
+    opacity: 0.9;
+}
+
+.small_photo_container_2 .h6_5 {
+    position: relative;
+    top: 115px;
+    left: 15px;
+}
+
+html, body {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+.item_17 img {
+    position: relative;
+    height: 180px;
+    width: auto;
+    left: 20px;
+    top: -120px;
+}
+
+.small_photo_container_2 .h6_6 {
+    position: absolute;
+    top: 214px;
+    left: 205px;
+}
+
+.item_18 img {
+    position: relative;
+    height: 180px;
+    width: auto;
+    left: 15px;
+    top: -65px;
+}
+
+.item_19 img {
+    position: relative;
+    height: 180px;
+    width: auto;
+    left: 20px;
+    top: -65px;
+}
+
+.small_photo_container_2 .h6_7 {
+    position: absolute;
+    top: 452px;
+    left: 205px;
+}
+
+.small_photo_container_2 .h6_8 {
+    position: absolute;
+    top: 452px;
+    left: 15px;
+}
+
+.small_photo_container_3 {
+    position: relative;
+    height: 570px;
+    width: 400px;
+    top: -1625px;
+    right: 470px;
+    border-radius: 10px;
+    border: 0.3px gray solid;
+}
+
+.small_photo_container_3 h6 {
+    font-family: "Segoe UI Variable", "Segoe UI", system-ui, -apple-system, sans-serif;
+    font-weight: 400;
+    font-size: 14px;
+    opacity: 0.9;
+}
+
+.small_photo_container_3 .h6_9 {
+    position: absolute;
+    top: 215px;
+    left: 20px;
+}
+
+.small_photo_container_3 h1 {
+    position: relative;
+    left: 10px;
+    font-size: 23px;
+    font-family: Amazon;
+    font-weight: bolder;
+    top: -5px;
+}
+
+#arrow_3 {
+    position: relative;
+    top: -45px;
+    right: -365px;
+    opacity: 0.2;
+    font-weight: 100px;
+}
+
+.item_20 img {
+    position: absolute;
+    height: 180px;
+    width: auto;
+    left: 15px;
+    top: 65px;
+}
+
+.item_21 img {
+    position: absolute;
+    height: 180px;
+    width: auto;
+    left: 203px;
+    top: 65px;
+}
+
+.small_photo_container_3 .h6_10 {
+    position: absolute;
+    top: 215px;
+    left: 205px;
+}
+
+.item_22 img {
+    position: absolute;
+    height: 180px;
+    width: auto;
+    left: 203px;
+    top: 302px;
+}
+
+.item_23 img {
+    position: absolute;
+    height: 180px;
+    width: auto;
+    left: 15px;
+    top: 302px;
+}
+
+.small_photo_container_3 .h6_11 {
+    position: absolute;
+    top: 450px;
+    left: 20px;
+}
+.small_photo_container_3 .h6_12 {
+    position: absolute;
+    top: 450px;
+    left: 205px;
+}
+
+.small_photo_container_4 {
+    position: absolute;
+    height: 570px;
+    width: 400px;
+    top: 592px;
+    right: -300px;
+    border-radius: 10px;
+    border: 0.3px gray solid;
+}
+
+#arrow_4 {
+    position: absolute;
+    top: 15px;
+    right: 7px;
+    opacity: 0.2;
+    font-weight: 100px;
+}
+
+.small_photo_container_4 h1 {
+    position: relative;
+    left: 10px;
+    font-size: 23px;
+    font-family: Amazon;
+    font-weight: bolder;
+    top: -5px;
+}
+
+.item_24 img {
+    position: absolute;
+    height: 180px;
+    width: auto;
+    left: 15px;
+    top: 302px;
+}
+
+.item_25 img {
+    position: absolute;
+    height: 180px;
+    width: auto;
+    left: 203px;
+    top: 302px;
+}
+
+.item_26 img {
+    position: absolute;
+    height: 180px;
+    width: auto;
+    left: 203px;
+    top: 65px;
+}
+
+.item_27 img {
+    position: absolute;
+    height: 180px;
+    width: auto;
+    left: 15px;
+    top: 65px;
+}
+
+.small_photo_container_4 h6 {
+    font-family: "Segoe UI Variable", "Segoe UI", system-ui, -apple-system, sans-serif;
+    font-weight: 400;
+    font-size: 14px;
+    opacity: 0.9;
+}
+
+.small_photo_container_4 .h6_13 {
+    position: absolute;
+    top: 215px;
+    left: 20px;
+}
+
+.small_photo_container_4 .h6_14 {
+    position: absolute;
+    top: 215px;
+    left: 205px;
+}
+
+.small_photo_container_4 .h6_15 {
+    position: absolute;
+    top: 450px;
+    left: 20px;
+}
+
+.small_photo_container_4 .h6_16 {
+    position: absolute;
+    top: 450px;
+    left: 205px;
+}
+
+
+.photo_container {
+  overflow-x: auto;
+}
+
+.photo_container::-webkit-scrollbar {
+  height: 12px;
+  background: transparent;
+}
+
+.photo_container::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.photo_container::-webkit-scrollbar-thumb {
+  background: transparent;
+}
+
+
+hr {
+  position: absolute;
+  border: none;
+  border-top: 0.5px solid #ccc;
+  width: 100%;
+  margin: 16px 0;
+  bottom: -1150px
+}
+
+.f1 {
+    position: absolute;
+    bottom: -1180px;
+    left: 400px;
+}
+.f2 {
+    position: absolute;
+    bottom: -1180px;
+    left: 550px;
+}
+.f3 {
+    position: absolute;
+    bottom: -1180px;
+    left: 700px;
+}
+.f4 {
+    position: absolute;
+    bottom: -1180px;
+    left: 850px;
+}
+.f5 {
+    position: absolute;
+    bottom: -1180px;
+    left: 1000px;
+}
+.f6 {
+    position: absolute;
+    bottom: -1180px;
+    left: 1150px;
+}
+.f7 {
+    position: absolute;
+    bottom: -1180px;
+    left: 1300px;
+}
+
+a {
+    text-decoration: none;
+    color: #7290C9;
+}
+
+input[type="search"],
+input[type="search"]::-webkit-search-decoration,
+input[type="search"]::-webkit-search-cancel-button {
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+input[type="search"] {
+  border: none;
+  outline: none;
+  box-shadow: none;
+}
+
+input[type="search"]:focus,
+input[type="search"]:focus-visible {
+  border: none;
+  outline: none;
+  box-shadow: none;
+}
